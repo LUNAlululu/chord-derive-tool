@@ -1,0 +1,56 @@
+﻿<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>和弦推导工具 - 主和弦→下属/属/属七和弦</title>
+    <!-- 引入样式文件 -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 页面容器（居中布局） -->
+    <div class="container">
+        <!-- 标题区域 -->
+        <header class="title-header">
+            <h1>音乐和弦推导工具</h1>
+            <p>选定主和弦，自动推导下属（IV）、属（V）、属七（V7）和弦</p>
+        </header>
+
+        <!-- 主和弦选择区域 -->
+        <section class="chord-select-section">
+            <h2 class="section-title">1. 选择主和弦（调性）</h2>
+            <div class="select-wrapper">
+                <label for="tonalitySelect">请选择调性：</label>
+                <!-- 调性下拉选择框（默认包含12个大调） -->
+                <select id="tonalitySelect" class="tonality-select">
+                    <option value="C大调">C大调</option>
+                    <option value="G大调">G大调</option>
+                    <option value="D大调">D大调</option>
+                    <option value="A大调">A大调</option>
+                    <option value="E大调">E大调</option>
+                    <option value="B大调">B大调</option>
+                    <option value="F#大调">F#大调</option>
+                    <option value="C#大调">C#大调</option>
+                    <option value="F大调">F大调</option>
+                    <option value="Bb大调">Bb大调</option>
+                    <option value="Eb大调">Eb大调</option>
+                    <option value="Ab大调">Ab大调</option>
+                </select>
+            </div>
+        </section>
+
+        <!-- 相关和弦展示区域 -->
+        <section class="chord-show-section">
+            <h2 class="section-title">2. 推导结果（相关和弦）</h2>
+            <!-- 和弦卡片容器（横向/纵向排列） -->
+            <div class="chord-card-container" id="chordCardContainer">
+                <!-- 和弦卡片将通过JavaScript动态生成 -->
+                <div class="empty-tip">请选择上方调性，自动展示推导结果</div>
+            </div>
+        </section>
+    </div>
+
+    <!-- 引入JS逻辑文件 -->
+    <script src="script.js"></script>
+</body>
+</html>
